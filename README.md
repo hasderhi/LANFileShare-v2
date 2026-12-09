@@ -5,6 +5,8 @@
 Like its predecessor, a really simple, minimal LAN file sharing utility.
 All you need are two devices connected to the same network. Start the server, scan the QR code, drop files in the browser.
 
+![Preview image showing the desktop application as well as the web panel](/preview/image.png)
+
 ## Run
 
 Requires Python 3.11+.
