@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <title>LANFileShare v2</title>
+  <link rel="icon" href="/assets/icon.png">
+  <link rel="apple-touch-icon" href="/assets/icon.png">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+  <header>
+    <header>
+      <img class="logo" src="/assets/icon.png" alt="LANFileShare">
+    </header>
+
+    <section id="app">
+      <label id="drop-zone" class="drop" for="file-input">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V5m0 0L8 9m4-4 4 4M5 19h14"/></svg>
+        <span class="drop-title">Drop files here</span>
+        <span class="drop-sub">or choose from your device</span>
+      </label>
+      <input id="file-input" class="visually-hidden" type="file" multiple>
+
+      <ul id="file-list" class="files" hidden></ul>
+      <p id="empty" class="empty">No files yet</p>
+    </section>
+
+    <section id="locked" class="locked" hidden>
+      <h1>Link required</h1>
+      <p>Open the link or scan the QR code shown in the LANFileShare app.</p>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <footer>
+    LANFileShare v2, a tk_dev application<br>
+    Copyright &copy; 2026 Annabeth Kisling
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="/assets/logo_dark.png">
+      <img class="logo" src="/assets/logo_light.png" alt="tk_dev Software">
+    </picture>
+  </footer>
+</body>
+</html>
