@@ -9,6 +9,35 @@ All you need are two devices connected to the same network. Start the server, sc
 
 ## Run
 
+### Binaries
+
+#### Pre-Builts
+
+I provide pre-built binaries for Linux and Windows through [GitHub Releases](https://github.com/hasderhi/LANFileShare-v2/releases/latest). If you are using a supported operating system and distro, this is the easiest way to run the application.
+
+> [!WARNING]  
+> **Please note:** As this is an open-source project developed in my free time, I cannot guarantee signed binaries or provide pre-built executables for every operating system and distribution. If you do not wish to use the provided binaries or require support for a different OS or Linux distribution, please refer to the next section for instructions on building the application from source.
+
+#### Building from source
+
+Building from source requires PyInstaller and is relatively straightforward as well.
+
+1. Make sure PyInstaller is available in your environment. You can install and verify it using:
+
+```bash
+pip install pyinstaller
+pyinstaller -v
+```
+2. Run the following command from the `src` directory:
+
+```bash
+pyinstaller --onefile --windowed --add-data "assets:assets" --add-data "web:web" --name="LANFileShare" --icon="/assets/icon.png" --hidden-import=PIL._tkinter_finder --collect-all=PIL main.py
+```
+
+3. Collect and run your built executable from the `dist` folder. On Linux, you may need to run `chmod +x` first to make it executable.
+
+### Native Python
+
 Requires Python 3.11+.
 
 ```bash
